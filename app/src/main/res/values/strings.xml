@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DailyTask Monitor</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_user_home">User Dashboard</string>
+    <string name="title_activity_supervisor_home">Supervisor Dashboard</string>
+
+    <!-- Login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign In / Register</string>
+    <string name="user_role">User</string>
+    <string name="supervisor_role">Supervisor</string>
+    <string name="select_role">Select Role</string>
+
+    <!-- User Home -->
+    <string name="btn_add_task">Add Task</string>
+    <string name="btn_save_tasks">Save Daily Tasks</string>
+    <string name="hint_task_title">Task Title</string>
+    <string name="hint_task_time">Time (HH:MM)</string>
+    <string name="your_qr_code">Your QR Code</string>
+    <string name="set_start_time">Set Day Start Time</string>
+
+    <!-- Supervisor Home -->
+    <string name="scan_qr">Scan User QR</string>
+    <string name="waiting_for_tasks">Waiting for user tasks...</string>
+    <string name="verify_task">Verify Task</string>
+    <string name="confirm">Confirm</string>
+    <string name="reject">Reject</string>
+
+    <!-- Alarm -->
+    <string name="alarm_title">Task Time!</string>
+    <string name="btn_task_done">I have finished the task</string>
+    <string name="waiting_supervisor">Waiting for Supervisor Approval...</string>
+    <string name="supervisor_rejected">Supervisor Rejected! Do it again.</string>
+</resources>
